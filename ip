@@ -2213,6 +2213,7 @@
 104.160.46.107 # US, United States
 104.167.223.170 # US, United States
 104.167.223.172 # US, United States
+104.167.28.59 # CA, Canada
 104.168.101.178 # US, United States
 104.168.103.115 # US, United States
 104.168.117.131 # US, United States
@@ -2807,6 +2808,7 @@
 110.136.28.95 # ID, Indonesia
 110.136.31.6 # ID, Indonesia
 110.14.190.217 # KR, South Korea
+110.157.26.26 # CN, China
 110.159.172.76 # MY, Malaysia
 110.164.193.195 # TH, Thailand
 110.164.193.196 # TH, Thailand
@@ -3353,6 +3355,7 @@
 115.120.229.179 # CN, China
 115.120.238.156 # CN, China
 115.127.105.122 # BD, Bangladesh
+115.127.139.250 # BD, Bangladesh
 115.128.113.150 # AU, Australia
 115.128.167.125 # AU, Australia
 115.129.253.20 # AU, Australia
@@ -4779,6 +4782,7 @@
 121.173.16.2 # KR, South Korea
 121.173.24.118 # KR, South Korea
 121.174.38.61 # KR, South Korea
+121.177.10.56 # KR, South Korea
 121.177.116.131 # KR, South Korea
 121.177.116.203 # KR, South Korea
 121.177.129.104 # KR, South Korea
@@ -5088,6 +5092,7 @@
 123.192.123.125 # TW, Taiwan
 123.201.117.2 # IN, India
 123.20.159.249 # VN, Vietnam
+123.20.160.215 # VN, Vietnam
 123.20.180.79 # VN, Vietnam
 123.202.250.180 # HK, Hong Kong
 123.203.100.142 # HK, Hong Kong
@@ -5301,6 +5306,7 @@
 124.7.227.98 # IN, India
 124.82.67.23 # MY, Malaysia
 124.89.83.31 # CN, China
+125.100.225.181 # JP, Japan
 125.110.244.61 # CN, China
 125.114.71.205 # CN, China
 125.122.102.148 # CN, China
@@ -5442,6 +5448,7 @@
 125.59.60.84 # HK, Hong Kong
 125.61.36.22 # KR, South Korea
 125.66.20.212 # CN, China
+125.66.247.15 # CN, China
 125.72.128.218 # CN, China
 125.72.54.155 # CN, China
 125.74.128.224 # CN, China
@@ -5595,6 +5602,7 @@
 129.121.143.33 # US, United States
 129.121.143.66 # US, United States
 129.121.32.44 # US, United States
+129.121.33.102 # US, United States
 129.121.33.174 # US, United States
 129.121.35.57 # US, United States
 129.121.36.186 # US, United States
@@ -5920,6 +5928,7 @@
 136.248.247.188 # CL, Chile
 136.255.154.106 # RO, Romania
 136.26.36.177 # US, United States
+136.30.197.235 # US, United States
 136.36.189.65 # US, United States
 136.49.53.226 # US, United States
 136.50.58.176 # US, United States
@@ -9303,6 +9312,7 @@
 168.144.31.11 # US, United States
 168.144.42.72 # US, United States
 168.144.45.211 # US, United States
+168.144.58.83 # US, United States
 168.144.64.190 # US, United States
 168.144.65.188 # US, United States
 168.144.65.213 # US, United States
@@ -10099,6 +10109,7 @@
 177.72.87.7 # BR, Brazil
 177.73.142.178 # BR, Brazil
 177.73.235.178 # BR, Brazil
+177.73.251.250 # BR, Brazil
 177.74.105.100 # BR, Brazil
 177.74.105.142 # BR, Brazil
 177.74.105.40 # BR, Brazil
@@ -10356,6 +10367,7 @@
 179.43.176.236 # CH, Switzerland
 179.43.189.36 # CH, Switzerland
 179.48.12.35 # BR, Brazil
+179.48.246.202 # BR, Brazil
 179.48.248.245 # CR, Costa Rica
 179.48.4.14 # BR, Brazil
 179.48.54.162 # PE, Peru
@@ -10816,6 +10828,7 @@
 182.186.186.19 # PK, Pakistan
 182.186.190.83 # PK, Pakistan
 182.186.193.146 # PK, Pakistan
+182.186.20.255 # PK, Pakistan
 182.186.20.47 # PK, Pakistan
 182.186.214.244 # PK, Pakistan
 182.186.229.6 # PK, Pakistan
@@ -11134,6 +11147,7 @@
 183.182.125.142 # LA, Laos
 183.195.23.42 # CN, China
 183.196.104.153 # CN, China
+183.196.212.164 # CN, China
 183.201.208.25 # CN, China
 183.207.186.22 # CN, China
 183.215.137.148 # CN, China
@@ -12682,6 +12696,7 @@
 193.24.211.201 # DE, Germany
 193.24.211.204 # DE, Germany
 193.24.211.206 # DE, Germany
+193.24.211.213 # DE, Germany
 193.24.211.218 # DE, Germany
 193.24.211.219 # DE, Germany
 193.24.211.22 # DE, Germany
@@ -13108,6 +13123,7 @@
 196.75.41.156 # MA, Morocco
 196.75.68.128 # MA, Morocco
 196.75.89.92 # MA, Morocco
+196.77.117.84 # MA, Morocco
 196.77.248.240 # MA, Morocco
 196.77.82.3 # MA, Morocco
 196.81.209.226 # MA, Morocco
@@ -13115,6 +13131,7 @@
 196.89.181.224 # MA, Morocco
 196.89.205.56 # MA, Morocco
 196.89.230.86 # MA, Morocco
+196.89.58.238 # MA, Morocco
 196.92.181.135 # MA, Morocco
 196.92.32.138 # MA, Morocco
 196.92.44.170 # MA, Morocco
@@ -13127,6 +13144,7 @@
 197.138.91.21 # KE, Kenya
 197.140.18.248 # DZ, Algeria
 197.153.57.103 # MA, Morocco
+197.153.57.93 # MA, Morocco
 197.156.250.188 # NG, Nigeria
 197.156.85.73 # ET, Ethiopia
 197.156.85.75 # ET, Ethiopia
@@ -13271,6 +13289,7 @@
 200.106.177.33 # BR, Brazil
 200.107.163.195 # PE, Peru
 200.108.174.4 # BR, Brazil
+200.109.188.160 # VE, Venezuela
 200.109.234.38 # VE, Venezuela
 200.110.199.252 # AR, Argentina
 200.11.121.86 # BR, Brazil
@@ -13805,6 +13824,7 @@
 203.176.221.227 # HK, Hong Kong
 203.177.0.71 # PH, Philippines
 203.177.29.142 # PH, Philippines
+203.181.25.11 # JP, Japan
 203.181.27.97 # JP, Japan
 203.185.198.132 # AU, Australia
 203.185.198.246 # AU, Australia
@@ -14243,6 +14263,7 @@
 210.22.130.22 # CN, China
 210.223.165.144 # KR, South Korea
 2.102.253.243 # GB, United Kingdom
+210.22.92.206 # CN, China
 210.241.233.51 # TW, Taiwan
 210.245.20.230 # VN, Vietnam
 210.245.34.113 # VN, Vietnam
@@ -14306,6 +14327,7 @@
 210.98.229.92 # KR, South Korea
 210.99.192.7 # KR, South Korea
 210.99.22.19 # KR, South Korea
+210.99.23.43 # KR, South Korea
 210.99.40.36 # KR, South Korea
 210.99.41.135 # KR, South Korea
 211.100.49.73 # CN, China
@@ -14848,6 +14870,7 @@
 217.168.220.102 # CZ, Czechia
 217.182.230.0 # FR, France
 217.182.253.249 # FR, France
+217.19.215.147 # MD, Moldova
 217.19.215.69 # MD, Moldova
 217.197.236.114 # RU, Russia
 217.198.6.120 # RU, Russia
@@ -15074,6 +15097,7 @@
 220.122.211.225 # KR, South Korea
 220.122.251.84 # KR, South Korea
 220.122.54.102 # KR, South Korea
+220.122.6.18 # KR, South Korea
 220.124.231.28 # KR, South Korea
 220.126.130.36 # KR, South Korea
 220.126.130.48 # KR, South Korea
@@ -15980,6 +16004,7 @@
 35.210.194.202 # BE, Belgium
 35.210.198.246 # BE, Belgium
 35.210.203.172 # BE, Belgium
+35.210.207.105 # BE, Belgium
 35.210.226.156 # BE, Belgium
 35.210.23.177 # BE, Belgium
 35.210.237.238 # BE, Belgium
@@ -15989,6 +16014,7 @@
 35.210.246.75 # BE, Belgium
 35.210.39.113 # BE, Belgium
 35.210.48.37 # BE, Belgium
+35.210.55.156 # BE, Belgium
 35.210.61.208 # BE, Belgium
 35.210.7.114 # BE, Belgium
 35.210.75.20 # BE, Belgium
@@ -16655,6 +16681,7 @@
 38.19.156.18 # US, United States
 38.19.159.254 # US, United States
 38.19.248.2 # US, United States
+38.199.215.119 # US, United States
 38.207.132.176 # HK, Hong Kong
 38.207.137.50 # JP, Japan
 38.22.160.113 # MX, Mexico
@@ -16895,6 +16922,7 @@
 39.36.96.131 # PK, Pakistan
 39.36.98.19 # PK, Pakistan
 39.37.227.205 # PK, Pakistan
+39.37.228.243 # PK, Pakistan
 39.37.229.190 # PK, Pakistan
 39.37.231.53 # PK, Pakistan
 39.37.234.189 # PK, Pakistan
@@ -18888,6 +18916,7 @@
 45.89.63.39 # GB, United Kingdom
 45.89.99.122 # NL, The Netherlands
 45.9.116.195 # DE, Germany
+45.9.168.118 # HU, Hungary
 45.91.81.111 # US, United States
 45.93.168.44 # TR, Türkiye
 45.93.169.154 # NL, The Netherlands
@@ -19128,6 +19157,7 @@
 47.108.30.155 # CN, China
 47.108.57.84 # CN, China
 47.108.64.246 # CN, China
+47.108.68.187 # CN, China
 47.108.76.199 # CN, China
 47.108.89.170 # CN, China
 47.109.151.181 # CN, China
@@ -22618,6 +22648,7 @@
 8.147.66.200 # CN, China
 8.148.146.58 # CN, China
 8.148.180.18 # CN, China
+8.148.187.113 # CN, China
 8.148.196.43 # CN, China
 8.148.200.35 # CN, China
 8.148.240.102 # CN, China
@@ -23345,6 +23376,7 @@
 82.67.14.182 # FR, France
 82.78.13.211 # RO, Romania
 82.79.57.112 # RO, Romania
+82.91.91.58 # IT, Italy
 82.96.164.227 # FR, France
 82.96.167.171 # FR, France
 82.96.32.42 # SE, Sweden
@@ -23572,6 +23604,7 @@
 85.215.134.196 # DE, Germany
 85.216.81.75 # DE, Germany
 85.221.190.207 # PL, Poland
+85.222.123.230 # PL, Poland
 85.228.121.10 # SE, Sweden
 85.234.135.186 # GB, United Kingdom
 85.234.140.214 # GB, United Kingdom
@@ -23707,6 +23740,7 @@
 87.200.230.169 # AE, United Arab Emirates
 87.201.127.149 # AE, United Arab Emirates
 87.205.17.23 # PL, Poland
+87.21.5.111 # IT, Italy
 87.221.139.71 # ES, Spain
 87.225.106.84 # RU, Russia
 87.226.190.225 # RU, Russia
@@ -23984,6 +24018,7 @@
 91.216.104.50 # TR, Türkiye
 91.217.10.6 # KZ, Kazakhstan
 91.218.183.204 # GB, United Kingdom
+91.218.193.216 # UA, Ukraine
 91.218.20.236 # NL, The Netherlands
 91.218.66.160 # DE, Germany
 91.218.66.85 # DE, Germany
@@ -24287,6 +24322,7 @@
 94.249.151.147 # DE, Germany
 94.249.63.174 # JO, Jordan
 94.253.15.171 # RU, Russia
+94.253.35.210 # RU, Russia
 94.254.0.157 # SE, Sweden
 94.254.0.234 # SE, Sweden
 94.254.50.251 # SE, Sweden
@@ -24336,6 +24372,7 @@
 95.130.227.33 # UZ, Uzbekistan
 95.131.149.228 # RU, Russia
 95.133.245.20 # UA, Ukraine
+95.142.188.198 # IT, Italy
 95.142.39.158 # RU, Russia
 95.142.39.67 # RU, Russia
 95.154.235.104 # GB, United Kingdom
@@ -24411,6 +24448,7 @@
 95.58.255.251 # KZ, Kazakhstan
 95.63.176.27 # ES, Spain
 95.6.66.134 # TR, Türkiye
+95.67.159.1 # RU, Russia
 95.71.127.158 # RU, Russia
 95.79.108.51 # RU, Russia
 95.79.112.59 # RU, Russia
@@ -24480,6 +24518,7 @@
 98.182.223.38 # US, United States
 98.190.61.254 # US, United States
 98.191.76.225 # US, United States
+98.204.134.124 # US, United States
 98.21.17.225 # US, United States
 98.26.115.52 # US, United States
 98.26.13.10 # US, United States

@@ -1147,6 +1147,7 @@
 103.172.113.192 # BD, Bangladesh
 103.172.113.193 # BD, Bangladesh
 103.172.154.255 # IN, India
+103.172.154.68 # IN, India
 103.172.20.218 # ID, Indonesia
 103.172.204.127 # ID, Indonesia
 103.172.204.136 # ID, Indonesia
@@ -2863,6 +2864,7 @@
 110.93.224.226 # PK, Pakistan
 110.93.250.7 # PK, Pakistan
 110.93.25.38 # KR, South Korea
+111.10.235.221 # CN, China
 111.113.28.194 # CN, China
 111.118.144.8 # KH, Cambodia
 111.118.249.34 # IN, India
@@ -2872,6 +2874,7 @@
 111.119.234.232 # SG, Singapore
 111.124.47.11 # CN, China
 111.126.125.42 # CN, China
+111.160.116.162 # CN, China
 111.160.79.114 # CN, China
 111.170.153.216 # CN, China
 111.171.127.190 # KR, South Korea
@@ -3195,6 +3198,7 @@
 113.250.184.183 # CN, China
 113.252.136.97 # HK, Hong Kong
 113.253.5.87 # HK, Hong Kong
+113.254.254.121 # HK, Hong Kong
 113.254.60.59 # HK, Hong Kong
 113.255.5.71 # HK, Hong Kong
 113.31.103.129 # CN, China
@@ -5417,6 +5421,7 @@
 125.228.233.195 # TW, Taiwan
 125.228.246.219 # TW, Taiwan
 125.228.7.203 # TW, Taiwan
+125.229.137.165 # TW, Taiwan
 125.229.147.103 # TW, Taiwan
 125.229.55.64 # TW, Taiwan
 125.229.65.111 # TW, Taiwan
@@ -8180,6 +8185,7 @@
 157.10.89.22 # ID, Indonesia
 157.119.70.239 # ,
 157.119.70.25 # ,
+157.125.109.0 # GB, United Kingdom
 157.125.18.186 # GB, United Kingdom
 157.15.124.186 # ID, Indonesia
 157.15.40.37 # ID, Indonesia
@@ -9570,6 +9576,7 @@
 171.48.24.121 # IN, India
 171.50.245.77 # IN, India
 171.50.247.132 # IN, India
+171.60.164.42 # IN, India
 171.61.17.141 # IN, India
 171.61.18.106 # IN, India
 171.61.19.106 # IN, India
@@ -9955,6 +9962,7 @@
 176.226.180.65 # RU, Russia
 176.226.195.243 # RU, Russia
 176.226.242.187 # RU, Russia
+176.235.174.246 # TR, Türkiye
 176.236.184.226 # TR, Türkiye
 176.236.21.74 # TR, Türkiye
 176.238.90.169 # TR, Türkiye
@@ -9999,6 +10007,7 @@
 176.65.240.242 # IR, Iran
 176.78.16.10 # PT, Portugal
 176.78.93.142 # PT, Portugal
+176.79.23.15 # PT, Portugal
 176.79.4.245 # PT, Portugal
 176.88.191.150 # TR, Türkiye
 176.9.22.222 # DE, Germany
@@ -10151,6 +10160,7 @@
 178.105.31.42 # GB, United Kingdom
 178.105.63.99 # GB, United Kingdom
 178.105.84.57 # GB, United Kingdom
+178.124.209.241 # BY, Belarus
 178.128.102.63 # SG, Singapore
 178.128.108.32 # SG, Singapore
 178.128.1.119 # US, United States
@@ -10905,6 +10915,7 @@
 182.252.95.112 # BD, Bangladesh
 182.253.105.210 # ID, Indonesia
 182.253.121.105 # ID, Indonesia
+182.253.12.185 # ID, Indonesia
 182.253.156.173 # ID, Indonesia
 182.253.156.184 # ID, Indonesia
 182.253.159.130 # ID, Indonesia
@@ -12176,6 +12187,7 @@
 189.217.130.86 # MX, Mexico
 189.222.235.244 # MX, Mexico
 189.230.168.139 # MX, Mexico
+189.233.140.90 # MX, Mexico
 189.23.51.118 # BR, Brazil
 189.239.176.182 # MX, Mexico
 189.240.44.9 # MX, Mexico
@@ -12775,6 +12787,7 @@
 194.113.235.89 # RU, Russia
 194.113.236.217 # RU, Russia
 194.113.37.124 # US, United States
+194.114.128.138 # RU, Russia
 194.116.191.6 # TR, Türkiye
 194.116.236.214 # TR, Türkiye
 194.1.184.72 # TR, Türkiye
@@ -13021,6 +13034,7 @@
 196.196.253.2 # GB, United Kingdom
 196.196.53.101 # LV, Latvia
 196.199.40.4 # GB, United Kingdom
+196.200.52.114 # ML, Mali
 196.202.73.101 # EG, Egypt
 196.202.91.186 # EG, Egypt
 196.203.63.80 # TN, Tunisia
@@ -13883,6 +13897,7 @@
 203.215.177.203 # PK, Pakistan
 203.2.164.205 # CN, China
 203.217.169.90 # KH, Cambodia
+203.218.25.233 # HK, Hong Kong
 203.218.78.6 # HK, Hong Kong
 203.219.209.89 # AU, Australia
 203.219.241.202 # AU, Australia
@@ -14600,6 +14615,7 @@
 212.237.219.42 # FI, Finland
 212.25.35.66 # BG, Bulgaria
 212.28.184.195 # US, United States
+212.28.89.141 # MD, Moldova
 212.3.155.8 # RU, Russia
 212.33.198.115 # IR, Iran
 212.33.198.185 # IR, Iran
@@ -15099,6 +15115,7 @@
 220.119.88.1 # KR, South Korea
 220.121.111.214 # KR, South Korea
 220.121.111.247 # KR, South Korea
+220.121.36.59 # KR, South Korea
 220.121.75.15 # KR, South Korea
 220.121.75.88 # KR, South Korea
 220.121.76.245 # KR, South Korea
@@ -15143,6 +15160,7 @@
 220.181.172.243 # CN, China
 220.181.77.165 # CN, China
 220.181.77.166 # CN, China
+220.189.105.64 # CN, China
 220.203.12.53 # CN, China
 220.205.122.146 # CN, China
 220.205.122.34 # CN, China
@@ -15199,6 +15217,7 @@
 220.86.175.43 # KR, South Korea
 220.86.29.37 # KR, South Korea
 220.87.36.33 # KR, South Korea
+220.87.56.147 # KR, South Korea
 220.88.220.59 # KR, South Korea
 220.88.245.147 # KR, South Korea
 220.88.59.171 # KR, South Korea
@@ -15364,6 +15383,7 @@
 222.239.56.211 # KR, South Korea
 222.242.206.26 # CN, China
 222.247.32.186 # CN, China
+222.252.250.113 # VN, Vietnam
 222.253.40.231 # VN, Vietnam
 222.254.1.252 # VN, Vietnam
 222.255.115.237 # VN, Vietnam
@@ -16016,7 +16036,9 @@
 35.210.19.110 # BE, Belgium
 35.210.194.202 # BE, Belgium
 35.210.198.246 # BE, Belgium
+35.210.200.154 # BE, Belgium
 35.210.203.172 # BE, Belgium
+35.210.204.253 # BE, Belgium
 35.210.207.105 # BE, Belgium
 35.210.226.156 # BE, Belgium
 35.210.23.177 # BE, Belgium
@@ -16883,6 +16905,7 @@
 39.34.210.239 # PK, Pakistan
 39.34.213.138 # PK, Pakistan
 39.34.213.253 # PK, Pakistan
+39.34.215.136 # PK, Pakistan
 39.34.215.76 # PK, Pakistan
 39.34.22.106 # PK, Pakistan
 39.34.223.190 # PK, Pakistan
@@ -17136,6 +17159,7 @@
 39.61.131.40 # PK, Pakistan
 39.61.136.106 # PK, Pakistan
 39.61.137.154 # PK, Pakistan
+39.61.137.32 # PK, Pakistan
 39.61.142.178 # PK, Pakistan
 39.61.143.185 # PK, Pakistan
 39.61.143.4 # PK, Pakistan
@@ -17219,6 +17243,7 @@
 41.140.120.108 # MA, Morocco
 41.140.211.16 # MA, Morocco
 41.140.34.237 # MA, Morocco
+41.140.83.21 # MA, Morocco
 41.141.130.70 # MA, Morocco
 41.141.182.152 # MA, Morocco
 41.141.182.35 # MA, Morocco
@@ -18447,6 +18472,9 @@
 45.197.150.38 # MU, Mauritius
 45.198.224.140 # SE, Sweden
 45.198.224.141 # SE, Sweden
+45.198.224.154 # SE, Sweden
+45.198.224.15 # SE, Sweden
+45.198.224.31 # SE, Sweden
 45.198.224.92 # SE, Sweden
 45.200.232.125 # US, United States
 45.201.140.227 # KH, Cambodia
@@ -21254,6 +21282,7 @@
 59.84.11.176 # JP, Japan
 59.88.212.132 # IN, India
 59.90.69.78 # IN, India
+59.91.84.36 # IN, India
 5.99.196.202 # IT, Italy
 59.9.198.71 # KR, South Korea
 59.92.50.157 # IN, India
@@ -22320,9 +22349,11 @@
 78.46.80.6 # DE, Germany
 78.47.173.124 # DE, Germany
 78.47.46.253 # DE, Germany
+78.61.106.113 # LT, Lithuania
 78.66.248.195 # SE, Sweden
 78.66.45.101 # SE, Sweden
 78.67.161.64 # SE, Sweden
+78.68.215.114 # SE, Sweden
 78.73.10.138 # SE, Sweden
 78.73.158.63 # SE, Sweden
 78.73.70.43 # SE, Sweden
@@ -22342,6 +22373,7 @@
 79.108.220.136 # ES, Spain
 79.110.50.21 # TR, Türkiye
 79.110.55.50 # KR, South Korea
+79.111.145.234 # RU, Russia
 79.112.118.78 # ES, Spain
 79.112.23.202 # ES, Spain
 79.112.54.219 # ES, Spain
@@ -23895,6 +23927,7 @@
 89.218.69.66 # KZ, Kazakhstan
 89.219.124.121 # IR, Iran
 89.22.134.64 # RU, Russia
+89.222.160.93 # RU, Russia
 89.22.225.215 # SE, Sweden
 89.22.227.165 # SE, Sweden
 89.22.237.85 # SE, Sweden

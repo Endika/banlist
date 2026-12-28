@@ -251,6 +251,7 @@
 101.37.87.23 # CN, China
 101.37.88.200 # CN, China
 101.42.0.42 # CN, China
+101.42.118.74 # CN, China
 101.42.2.136 # CN, China
 101.42.2.163 # CN, China
 101.42.235.213 # CN, China
@@ -1275,6 +1276,7 @@
 103.179.191.118 # VN, Vietnam
 103.179.191.162 # VN, Vietnam
 103.179.198.19 # BD, Bangladesh
+103.179.216.113 # ID, Indonesia
 103.179.217.33 # ID, Indonesia
 103.179.218.243 # ID, Indonesia
 103.179.27.94 # ID, Indonesia
@@ -1584,6 +1586,7 @@
 103.211.218.42 # SC, Seychelles
 103.211.219.171 # SC, Seychelles
 103.211.219.50 # SC, Seychelles
+103.211.219.58 # SC, Seychelles
 103.21.142.83 # CN, China
 103.211.59.6 # IN, India
 103.211.76.8 # IN, India
@@ -2393,6 +2396,7 @@
 105.224.26.196 # ZA, South Africa
 105.224.56.208 # ZA, South Africa
 105.226.6.215 # ZA, South Africa
+105.235.218.206 # MZ, Mozambique
 105.247.69.196 # ZA, South Africa
 105.27.148.94 # KE, Kenya
 105.28.108.165 # ZA, South Africa
@@ -2736,6 +2740,7 @@
 108.61.243.42 # US, United States
 108.83.166.174 # US, United States
 108.87.129.34 # US, United States
+109.102.140.246 # RO, Romania
 109.104.230.200 # IT, Italy
 109.107.189.250 # RU, Russia
 109.107.190.8 # FI, Finland
@@ -3035,6 +3040,8 @@
 112.124.11.94 # CN, China
 112.124.28.215 # CN, China
 112.124.39.99 # CN, China
+112.124.62.107 # CN, China
+112.124.68.150 # CN, China
 112.133.189.23 # KR, South Korea
 112.133.208.91 # IN, India
 112.133.228.250 # IN, India
@@ -3586,6 +3593,7 @@
 115.28.198.131 # CN, China
 115.28.200.56 # CN, China
 115.29.225.169 # CN, China
+115.29.235.93 # CN, China
 115.29.34.90 # CN, China
 115.63.100.90 # CN, China
 115.63.185.232 # CN, China
@@ -4169,6 +4177,7 @@
 118.31.249.253 # CN, China
 118.31.40.62 # CN, China
 118.31.46.115 # CN, China
+118.31.62.50 # CN, China
 118.31.72.139 # CN, China
 118.31.78.74 # CN, China
 118.31.79.124 # CN, China
@@ -4374,6 +4383,7 @@
 1.194.238.117 # CN, China
 119.42.96.25 # TH, Thailand
 119.45.0.66 # CN, China
+119.45.132.158 # CN, China
 119.45.218.24 # CN, China
 119.45.22.238 # CN, China
 119.45.40.108 # CN, China
@@ -4397,6 +4407,7 @@
 119.84.241.94 # CN, China
 119.84.46.211 # CN, China
 119.91.19.185 # CN, China
+119.91.238.207 # CN, China
 119.92.251.145 # PH, Philippines
 119.92.70.82 # PH, Philippines
 119.93.23.178 # PH, Philippines
@@ -4477,6 +4488,7 @@
 120.240.95.27 # CN, China
 120.24.119.233 # CN, China
 120.24.218.144 # CN, China
+120.24.229.73 # CN, China
 120.24.240.112 # CN, China
 120.24.25.71 # CN, China
 120.24.30.16 # CN, China
@@ -4606,6 +4618,7 @@
 120.27.196.58 # CN, China
 120.27.198.113 # CN, China
 120.27.198.173 # CN, China
+120.27.19.99 # CN, China
 120.27.202.177 # CN, China
 120.27.204.169 # CN, China
 120.27.212.187 # CN, China
@@ -4637,6 +4650,7 @@
 120.48.106.205 # CN, China
 120.48.106.235 # CN, China
 120.48.107.151 # CN, China
+120.48.108.72 # CN, China
 120.48.109.159 # CN, China
 120.48.11.36 # CN, China
 120.48.115.122 # CN, China
@@ -4965,11 +4979,13 @@
 1.214.117.218 # KR, South Korea
 121.41.31.208 # CN, China
 1.214.157.205 # KR, South Korea
+121.41.70.243 # CN, China
 121.41.76.233 # CN, China
 121.41.80.41 # CN, China
 121.41.87.108 # CN, China
 1.214.214.114 # KR, South Korea
 121.42.236.126 # CN, China
+121.43.102.217 # CN, China
 121.43.106.189 # CN, China
 121.43.125.129 # CN, China
 121.43.126.148 # CN, China
@@ -5331,6 +5347,7 @@
 124.221.95.208 # CN, China
 124.222.135.237 # CN, China
 124.222.153.120 # CN, China
+124.222.154.169 # CN, China
 124.222.156.161 # CN, China
 124.222.171.20 # CN, China
 124.222.222.135 # CN, China
@@ -5339,6 +5356,7 @@
 124.222.70.192 # CN, China
 124.222.73.147 # CN, China
 124.223.108.129 # CN, China
+124.223.179.31 # CN, China
 124.223.197.178 # CN, China
 124.223.217.174 # CN, China
 124.223.219.9 # CN, China
@@ -5598,6 +5616,7 @@
 128.199.157.145 # SG, Singapore
 128.199.16.106 # IN, India
 128.199.164.124 # SG, Singapore
+128.199.167.161 # SG, Singapore
 128.199.168.119 # SG, Singapore
 128.199.174.17 # SG, Singapore
 128.199.175.29 # SG, Singapore
@@ -5673,6 +5692,7 @@
 129.121.127.177 # US, United States
 129.121.133.6 # US, United States
 129.121.134.123 # US, United States
+129.121.136.199 # US, United States
 129.121.136.31 # US, United States
 129.121.139.106 # US, United States
 129.121.139.110 # US, United States
@@ -5680,6 +5700,7 @@
 129.121.140.71 # US, United States
 129.121.141.105 # US, United States
 129.121.141.3 # US, United States
+129.121.142.157 # US, United States
 129.121.142.19 # US, United States
 129.121.143.149 # US, United States
 129.121.143.191 # US, United States
@@ -5732,6 +5753,8 @@
 129.204.25.134 # CN, China
 129.204.60.235 # CN, China
 129.205.2.18 # UG, Uganda
+129.211.169.155 # CN, China
+129.211.171.163 # CN, China
 129.212.177.178 # US, United States
 129.212.177.52 # US, United States
 129.212.184.120 # US, United States
@@ -5962,6 +5985,7 @@
 134.209.179.95 # GB, United Kingdom
 134.209.184.221 # GB, United Kingdom
 134.209.186.182 # GB, United Kingdom
+134.209.193.165 # NL, The Netherlands
 134.209.198.196 # NL, The Netherlands
 134.209.203.178 # NL, The Netherlands
 134.209.205.218 # NL, The Netherlands
@@ -6149,6 +6173,7 @@
 138.197.93.235 # US, United States
 138.197.97.170 # US, United States
 138.199.21.235 # JP, Japan
+138.199.216.128 # DE, Germany
 138.199.233.19 # DE, Germany
 138.201.157.49 # DE, Germany
 138.201.249.115 # DE, Germany
@@ -6289,6 +6314,7 @@
 139.59.24.220 # IN, India
 139.59.244.155 # SG, Singapore
 139.59.244.68 # SG, Singapore
+139.59.247.47 # SG, Singapore
 139.59.25.106 # IN, India
 139.59.2.66 # IN, India
 139.59.30.109 # IN, India
@@ -6349,6 +6375,7 @@
 140.106.25.217 # CA, Canada
 140.106.25.230 # CA, Canada
 140.143.119.68 # CN, China
+140.143.164.40 # CN, China
 140.233.190.106 # US, United States
 140.233.190.162 # US, United States
 140.238.12.255 # KR, South Korea
@@ -7003,6 +7030,7 @@
 143.110.184.1 # IN, India
 143.110.186.36 # IN, India
 143.110.187.49 # IN, India
+143.110.189.156 # IN, India
 143.110.191.44 # IN, India
 143.110.205.196 # US, United States
 143.110.213.247 # CA, Canada
@@ -7072,6 +7100,7 @@
 143.202.104.13 # BR, Brazil
 143.202.104.29 # BR, Brazil
 143.202.162.201 # CR, Costa Rica
+143.202.209.172 # PY, Paraguay
 143.202.209.23 # PY, Paraguay
 143.202.65.152 # BR, Brazil
 143.20.97.9 # US, United States
@@ -7283,6 +7312,7 @@
 14.63.217.156 # KR, South Korea
 14.63.217.28 # KR, South Korea
 14.63.221.137 # KR, South Korea
+146.56.211.176 # CN, China
 146.56.224.203 # CN, China
 146.59.126.11 # FR, France
 146.59.13.40 # FR, France
@@ -7317,6 +7347,7 @@
 147.139.190.202 # ID, Indonesia
 147.139.195.155 # ID, Indonesia
 147.139.200.80 # ID, Indonesia
+147.139.209.109 # ID, Indonesia
 147.139.215.228 # ID, Indonesia
 147.139.240.212 # ID, Indonesia
 147.139.243.17 # ID, Indonesia
@@ -7425,6 +7456,7 @@
 149.129.214.203 # ID, Indonesia
 149.129.221.180 # ID, Indonesia
 149.129.233.28 # ID, Indonesia
+149.129.236.71 # ID, Indonesia
 149.129.243.245 # ID, Indonesia
 149.129.249.160 # ID, Indonesia
 149.129.250.12 # ID, Indonesia
@@ -7691,6 +7723,7 @@
 15.206.55.26 # IN, India
 152.136.113.183 # CN, China
 152.136.191.87 # CN, China
+152.136.247.40 # CN, China
 152.169.164.2 # AR, Argentina
 152.170.236.197 # AR, Argentina
 152.200.139.118 # CO, Colombia
@@ -7796,6 +7829,7 @@
 152.32.208.198 # US, United States
 152.32.209.152 # HK, Hong Kong
 152.32.209.166 # HK, Hong Kong
+152.32.209.7 # HK, Hong Kong
 152.32.210.165 # HK, Hong Kong
 152.32.211.151 # HK, Hong Kong
 152.32.211.163 # HK, Hong Kong
@@ -8234,6 +8268,7 @@
 156.232.9.164 # SC, Seychelles
 156.233.228.30 # US, United States
 156.233.229.9 # US, United States
+156.235.89.153 # US, United States
 156.236.31.46 # NL, The Netherlands
 156.236.31.85 # NL, The Netherlands
 156.236.66.15 # HK, Hong Kong
@@ -8246,6 +8281,7 @@
 156.238.16.164 # IN, India
 156.238.224.116 # US, United States
 156.238.246.148 # US, United States
+156.238.251.8 # US, United States
 156.238.252.133 # US, United States
 156.238.252.46 # US, United States
 156.239.225.149 # US, United States
@@ -8406,6 +8442,7 @@
 157.245.213.135 # US, United States
 157.245.220.50 # US, United States
 157.245.228.37 # US, United States
+157.245.240.110 # US, United States
 157.245.244.221 # US, United States
 157.245.247.254 # US, United States
 157.245.35.164 # GB, United Kingdom
@@ -8522,6 +8559,7 @@
 159.203.46.134 # CA, Canada
 159.203.83.195 # US, United States
 159.2.148.231 # CA, Canada
+159.223.102.145 # US, United States
 159.223.11.29 # NL, The Netherlands
 159.223.129.200 # US, United States
 159.223.146.141 # US, United States
@@ -8605,6 +8643,7 @@
 159.69.83.234 # DE, Germany
 159.75.131.28 # CN, China
 159.75.131.91 # CN, China
+159.75.144.239 # CN, China
 159.75.211.148 # CN, China
 159.89.105.31 # DE, Germany
 159.89.143.86 # US, United States
@@ -8617,6 +8656,7 @@
 159.89.21.202 # DE, Germany
 159.89.22.242 # DE, Germany
 159.89.2.235 # DE, Germany
+159.89.229.35 # US, United States
 159.89.237.238 # US, United States
 159.89.31.79 # DE, Germany
 159.89.34.155 # US, United States
@@ -8884,6 +8924,7 @@
 162.240.12.78 # US, United States
 162.240.148.15 # US, United States
 162.240.154.125 # US, United States
+162.240.154.26 # US, United States
 162.240.154.77 # US, United States
 162.240.156.34 # US, United States
 162.240.157.215 # US, United States
@@ -9338,6 +9379,7 @@
 167.172.152.94 # US, United States
 167.172.153.88 # US, United States
 167.172.163.103 # DE, Germany
+167.172.165.203 # DE, Germany
 167.172.166.36 # DE, Germany
 167.172.175.156 # DE, Germany
 167.172.187.11 # DE, Germany
@@ -9412,6 +9454,7 @@
 167.86.127.135 # FR, France
 167.86.145.190 # SA, Saudi Arabia
 167.86.67.34 # DE, Germany
+167.86.86.13 # DE, Germany
 167.86.91.176 # DE, Germany
 167.86.96.161 # FR, France
 167.86.97.224 # FR, France
@@ -10249,6 +10292,7 @@
 177.37.98.143 # BR, Brazil
 177.37.98.163 # BR, Brazil
 177.37.98.234 # BR, Brazil
+177.39.16.51 # BR, Brazil
 177.43.43.211 # BR, Brazil
 177.43.44.162 # BR, Brazil
 177.43.83.43 # BR, Brazil
@@ -10449,6 +10493,7 @@
 178.62.214.85 # NL, The Netherlands
 178.62.233.127 # NL, The Netherlands
 178.62.31.218 # GB, United Kingdom
+178.62.43.176 # GB, United Kingdom
 178.62.51.125 # GB, United Kingdom
 178.62.53.116 # GB, United Kingdom
 178.62.72.77 # GB, United Kingdom
@@ -10535,6 +10580,7 @@
 179.42.124.80 # BR, Brazil
 179.42.96.159 # BR, Brazil
 179.43.153.10 # CH, Switzerland
+179.43.172.194 # CH, Switzerland
 179.43.176.236 # CH, Switzerland
 179.43.189.36 # CH, Switzerland
 179.48.12.35 # BR, Brazil
@@ -10803,6 +10849,7 @@
 181.224.253.233 # PE, Peru
 181.224.254.73 # PE, Peru
 181.224.35.2 # CO, Colombia
+181.224.6.134 # BR, Brazil
 181.228.68.222 # AR, Argentina
 181.228.68.232 # AR, Argentina
 181.228.80.171 # AR, Argentina
@@ -11280,6 +11327,7 @@
 183.105.15.183 # KR, South Korea
 183.105.3.221 # KR, South Korea
 183.106.204.199 # KR, South Korea
+183.106.237.242 # KR, South Korea
 183.106.94.139 # KR, South Korea
 183.106.99.80 # KR, South Korea
 183.107.24.186 # KR, South Korea
@@ -11933,6 +11981,7 @@
 186.248.234.50 # BR, Brazil
 186.248.234.66 # BR, Brazil
 186.251.71.202 # BR, Brazil
+186.27.161.127 # CO, Colombia
 186.29.164.239 # CO, Colombia
 186.30.115.187 # CO, Colombia
 186.31.95.163 # CO, Colombia
@@ -12029,6 +12078,7 @@
 187.188.0.71 # MX, Mexico
 187.191.2.213 # MX, Mexico
 187.192.86.212 # MX, Mexico
+187.194.140.116 # MX, Mexico
 187.204.239.129 # MX, Mexico
 187.210.77.100 # MX, Mexico
 187.212.0.221 # MX, Mexico
@@ -12637,6 +12687,7 @@
 191.233.25.20 # BR, Brazil
 191.242.105.131 # BR, Brazil
 191.242.105.133 # BR, Brazil
+191.243.56.178 # BR, Brazil
 191.243.56.183 # BR, Brazil
 191.251.10.82 # BR, Brazil
 191.252.101.103 # BR, Brazil
@@ -12726,6 +12777,7 @@
 192.169.201.223 # US, United States
 192.169.201.6 # US, United States
 192.169.213.186 # US, United States
+192.169.216.10 # US, United States
 192.169.226.134 # US, United States
 192.169.232.223 # US, United States
 192.169.89.69 # US, United States
@@ -13230,6 +13282,7 @@
 196.202.91.186 # EG, Egypt
 196.203.63.80 # TN, Tunisia
 196.204.124.234 # EG, Egypt
+196.204.23.10 # EG, Egypt
 196.204.240.61 # EG, Egypt
 196.204.71.189 # EG, Egypt
 196.206.92.112 # MA, Morocco
@@ -13238,6 +13291,7 @@
 196.217.62.88 # MA, Morocco
 196.218.222.18 # EG, Egypt
 196.219.138.198 # EG, Egypt
+196.219.224.230 # EG, Egypt
 196.219.43.156 # EG, Egypt
 196.219.86.38 # EG, Egypt
 196.220.238.207 # NG, Nigeria
@@ -13766,6 +13820,7 @@
 20.193.152.133 # IN, India
 20.193.153.215 # IN, India
 20.193.157.189 # IN, India
+20.193.245.190 # IN, India
 20.193.250.198 # IN, India
 20.196.64.198 # KR, South Korea
 20.197.20.173 # IN, India
@@ -13783,6 +13838,7 @@
 20.205.19.121 # HK, Hong Kong
 20.207.121.172 # IN, India
 202.101.144.44 # CN, China
+20.210.225.119 # JP, Japan
 202.10.35.206 # ID, Indonesia
 202.103.55.155 # CN, China
 202.103.55.158 # CN, China
@@ -14279,6 +14335,7 @@
 207.154.244.110 # DE, Germany
 207.154.247.4 # DE, Germany
 207.154.250.192 # DE, Germany
+207.154.250.9 # DE, Germany
 207.154.252.46 # DE, Germany
 207.154.254.44 # DE, Germany
 207.166.164.240 # SG, Singapore
@@ -14850,6 +14907,7 @@
 212.56.34.188 # DE, Germany
 212.57.185.186 # RU, Russia
 212.64.201.210 # TR, Türkiye
+212.64.26.169 # CN, China
 212.67.12.169 # RU, Russia
 212.72.14.207 # OM, Oman
 212.7.228.242 # RU, Russia
@@ -14884,6 +14942,7 @@
 213.136.76.146 # FR, France
 213.136.87.161 # FR, France
 213.136.87.233 # FR, France
+213.136.92.16 # FR, France
 213.142.143.51 # TR, Türkiye
 213.142.151.19 # TR, Türkiye
 213.142.151.38 # TR, Türkiye
@@ -15043,6 +15102,7 @@
 216.9.226.126 # TR, Türkiye
 216.9.226.136 # TR, Türkiye
 216.9.226.141 # TR, Türkiye
+216.99.218.7 # US, United States
 217.100.178.18 # NL, The Netherlands
 217.107.219.191 # RU, Russia
 217.112.80.175 # GB, United Kingdom
@@ -15139,6 +15199,7 @@
 217.211.63.231 # SE, Sweden
 217.212.218.86 # SE, Sweden
 217.216.50.143 # ES, Spain
+217.216.58.247 # ES, Spain
 217.216.59.252 # ES, Spain
 217.216.67.90 # ES, Spain
 217.216.78.34 # ES, Spain
@@ -16175,6 +16236,7 @@
 34.172.21.230 # US, United States
 34.175.118.185 # ES, Spain
 34.185.164.18 # US, United States
+34.209.86.63 # US, United States
 34.21.117.217 # US, United States
 34.21.178.240 # SG, Singapore
 34.220.38.238 # US, United States
@@ -16285,6 +16347,7 @@
 35.208.7.216 # US, United States
 35.210.100.88 # BE, Belgium
 35.210.10.117 # BE, Belgium
+35.210.107.20 # BE, Belgium
 35.210.11.157 # BE, Belgium
 35.210.115.3 # BE, Belgium
 35.210.116.204 # BE, Belgium
@@ -17642,6 +17705,7 @@
 4.150.201.26 # US, United States
 4.155.234.1 # US, United States
 4.157.104.169 # US, United States
+4.157.250.195 # US, United States
 41.58.186.130 # NG, Nigeria
 41.58.186.132 # NG, Nigeria
 41.59.125.146 # TZ, Tanzania
@@ -17933,6 +17997,7 @@
 43.103.53.254 # SG, Singapore
 43.106.105.222 # SG, Singapore
 43.106.110.177 # SG, Singapore
+43.106.12.139 # SG, Singapore
 43.106.17.250 # SG, Singapore
 43.106.23.94 # SG, Singapore
 43.106.49.126 # SG, Singapore
@@ -17951,11 +18016,13 @@
 43.108.15.71 # SG, Singapore
 43.108.16.20 # SG, Singapore
 43.108.16.4 # SG, Singapore
+43.108.16.55 # SG, Singapore
 43.108.18.183 # SG, Singapore
 43.108.19.108 # SG, Singapore
 43.108.19.197 # SG, Singapore
 43.108.19.95 # SG, Singapore
 43.108.32.18 # SG, Singapore
+43.108.34.246 # SG, Singapore
 43.108.34.65 # SG, Singapore
 43.108.34.68 # SG, Singapore
 43.108.37.116 # SG, Singapore
@@ -17991,6 +18058,7 @@
 43.129.193.109 # HK, Hong Kong
 43.129.241.249 # HK, Hong Kong
 43.129.33.244 # ID, Indonesia
+43.129.44.66 # ID, Indonesia
 43.129.54.130 # ID, Indonesia
 43.129.56.70 # ID, Indonesia
 43.129.56.71 # ID, Indonesia
@@ -18104,6 +18172,7 @@
 43.134.78.21 # SG, Singapore
 43.134.84.150 # SG, Singapore
 43.134.85.158 # SG, Singapore
+43.134.86.40 # SG, Singapore
 43.134.87.90 # SG, Singapore
 43.134.88.163 # SG, Singapore
 43.134.96.20 # SG, Singapore
@@ -18417,14 +18486,17 @@
 43.166.4.224 # KR, South Korea
 43.167.197.189 # JP, Japan
 43.167.198.92 # JP, Japan
+43.167.20.102 # JP, Japan
 43.167.210.115 # JP, Japan
 43.167.212.236 # JP, Japan
 43.167.22.139 # JP, Japan
 43.167.225.244 # JP, Japan
 43.167.23.218 # JP, Japan
+43.167.237.2 # JP, Japan
 43.167.238.118 # JP, Japan
 43.167.242.138 # JP, Japan
 43.167.242.239 # JP, Japan
+43.167.4.127 # JP, Japan
 43.172.117.24 # SG, Singapore
 43.172.74.146 # SG, Singapore
 43.172.97.156 # SG, Singapore
@@ -18778,6 +18850,7 @@
 45.194.37.134 # US, United States
 45.194.37.187 # US, United States
 45.194.37.246 # US, United States
+45.194.92.22 # MU, Mauritius
 45.195.221.26 # US, United States
 45.195.250.248 # MU, Mauritius
 45.195.69.239 # MY, Malaysia
@@ -19472,6 +19545,7 @@
 47.100.33.129 # CN, China
 47.100.33.220 # CN, China
 47.100.73.120 # CN, China
+47.101.169.132 # CN, China
 47.101.173.220 # CN, China
 47.102.107.147 # CN, China
 47.102.139.156 # CN, China
@@ -19512,6 +19586,7 @@
 47.107.79.162 # CN, China
 47.108.130.167 # CN, China
 47.108.134.176 # CN, China
+47.108.158.170 # CN, China
 47.108.167.128 # CN, China
 47.108.184.94 # CN, China
 47.108.201.6 # CN, China
@@ -19579,9 +19654,11 @@
 47.116.163.71 # CN, China
 47.116.186.104 # CN, China
 47.116.223.153 # CN, China
+47.116.24.121 # CN, China
 47.116.27.146 # CN, China
 47.116.44.56 # CN, China
 47.117.168.158 # CN, China
+47.117.25.84 # CN, China
 47.117.46.177 # CN, China
 47.117.89.53 # CN, China
 47.118.30.89 # CN, China
@@ -19671,6 +19748,7 @@
 47.236.147.73 # SG, Singapore
 47.236.147.84 # SG, Singapore
 47.236.148.155 # SG, Singapore
+47.236.150.195 # SG, Singapore
 47.236.150.243 # SG, Singapore
 47.236.150.68 # SG, Singapore
 47.236.151.204 # SG, Singapore
@@ -19700,6 +19778,7 @@
 47.236.173.71 # SG, Singapore
 47.236.173.77 # SG, Singapore
 47.236.177.215 # SG, Singapore
+47.236.177.88 # SG, Singapore
 47.236.178.215 # SG, Singapore
 47.236.179.249 # SG, Singapore
 47.236.179.82 # SG, Singapore
@@ -19714,6 +19793,7 @@
 47.236.194.139 # SG, Singapore
 47.236.195.188 # SG, Singapore
 47.236.196.15 # SG, Singapore
+47.236.197.243 # SG, Singapore
 47.236.198.148 # SG, Singapore
 47.236.198.244 # SG, Singapore
 47.236.200.120 # SG, Singapore
@@ -19801,10 +19881,13 @@
 47.236.43.197 # SG, Singapore
 47.236.43.231 # SG, Singapore
 47.236.43.252 # SG, Singapore
+47.236.43.76 # SG, Singapore
 47.236.4.74 # SG, Singapore
 47.236.50.100 # SG, Singapore
 47.236.50.237 # SG, Singapore
+47.236.50.73 # SG, Singapore
 47.236.5.210 # SG, Singapore
+47.236.52.209 # SG, Singapore
 47.236.58.30 # SG, Singapore
 47.236.58.74 # SG, Singapore
 47.236.61.10 # SG, Singapore
@@ -19814,6 +19897,7 @@
 47.236.65.185 # SG, Singapore
 47.236.65.81 # SG, Singapore
 47.236.66.135 # SG, Singapore
+47.236.67.17 # SG, Singapore
 47.236.67.218 # SG, Singapore
 47.236.67.65 # SG, Singapore
 47.236.75.74 # SG, Singapore
@@ -19822,6 +19906,9 @@
 47.236.78.62 # SG, Singapore
 47.236.81.142 # SG, Singapore
 47.236.81.227 # SG, Singapore
+47.236.83.157 # SG, Singapore
+47.236.87.170 # SG, Singapore
+47.236.88.124 # SG, Singapore
 47.236.88.175 # SG, Singapore
 47.236.89.58 # SG, Singapore
 47.236.89.77 # SG, Singapore
@@ -19839,6 +19926,7 @@
 47.237.100.228 # SG, Singapore
 47.237.100.230 # SG, Singapore
 47.237.10.103 # SG, Singapore
+47.237.101.108 # SG, Singapore
 47.237.101.146 # SG, Singapore
 47.237.10.209 # SG, Singapore
 47.237.10.242 # SG, Singapore
@@ -19858,6 +19946,7 @@
 47.237.120.41 # SG, Singapore
 47.237.120.59 # SG, Singapore
 47.237.120.60 # SG, Singapore
+47.237.122.43 # SG, Singapore
 47.237.12.254 # SG, Singapore
 47.237.123.136 # SG, Singapore
 47.237.123.195 # SG, Singapore
@@ -19872,6 +19961,7 @@
 47.237.138.240 # SG, Singapore
 47.237.139.198 # SG, Singapore
 47.237.14.124 # SG, Singapore
+47.237.146.222 # SG, Singapore
 47.237.146.231 # SG, Singapore
 47.237.149.215 # SG, Singapore
 47.237.152.191 # SG, Singapore
@@ -19906,6 +19996,7 @@
 47.237.29.129 # SG, Singapore
 47.237.29.154 # SG, Singapore
 47.237.29.183 # SG, Singapore
+47.237.29.200 # SG, Singapore
 47.237.29.5 # SG, Singapore
 47.237.30.186 # SG, Singapore
 47.237.30.82 # SG, Singapore
@@ -19919,6 +20010,7 @@
 47.237.68.57 # SG, Singapore
 47.237.6.85 # SG, Singapore
 47.237.70.203 # SG, Singapore
+47.237.70.38 # SG, Singapore
 47.237.71.172 # SG, Singapore
 47.237.73.127 # SG, Singapore
 47.237.74.19 # SG, Singapore
@@ -19943,6 +20035,7 @@
 47.237.90.130 # SG, Singapore
 47.237.90.82 # SG, Singapore
 47.237.93.157 # SG, Singapore
+47.237.93.200 # SG, Singapore
 47.237.93.3 # SG, Singapore
 47.237.93.98 # SG, Singapore
 47.237.94.179 # SG, Singapore
@@ -20138,6 +20231,7 @@
 47.243.133.223 # HK, Hong Kong
 47.243.146.83 # HK, Hong Kong
 47.243.160.181 # HK, Hong Kong
+47.243.161.206 # HK, Hong Kong
 47.243.163.102 # HK, Hong Kong
 47.243.177.50 # HK, Hong Kong
 47.243.18.171 # HK, Hong Kong
@@ -20165,9 +20259,11 @@
 47.243.81.216 # HK, Hong Kong
 47.243.89.178 # HK, Hong Kong
 47.243.94.179 # HK, Hong Kong
+47.245.101.182 # SG, Singapore
 47.245.102.52 # SG, Singapore
 47.245.105.167 # SG, Singapore
 47.245.105.170 # SG, Singapore
+47.245.112.163 # SG, Singapore
 47.245.119.206 # SG, Singapore
 47.245.122.45 # SG, Singapore
 47.245.124.200 # SG, Singapore
@@ -20226,10 +20322,12 @@
 47.250.181.217 # MY, Malaysia
 47.250.181.61 # MY, Malaysia
 47.250.182.231 # MY, Malaysia
+47.250.182.83 # MY, Malaysia
 47.250.187.51 # MY, Malaysia
 47.250.190.232 # MY, Malaysia
 47.250.194.30 # MY, Malaysia
 47.250.196.175 # MY, Malaysia
+47.250.198.167 # MY, Malaysia
 47.250.208.152 # MY, Malaysia
 47.250.208.39 # MY, Malaysia
 47.250.209.41 # MY, Malaysia
@@ -20257,6 +20355,7 @@
 47.251.114.160 # US, United States
 47.251.117.244 # US, United States
 47.251.1.202 # US, United States
+47.251.12.107 # US, United States
 47.251.123.132 # US, United States
 47.251.124.72 # US, United States
 47.251.142.10 # US, United States
@@ -20311,6 +20410,7 @@
 47.253.123.246 # US, United States
 47.253.135.170 # US, United States
 47.253.141.144 # US, United States
+47.253.147.196 # US, United States
 47.253.147.238 # US, United States
 47.253.151.42 # US, United States
 47.253.166.186 # US, United States
@@ -20341,7 +20441,9 @@
 47.254.174.96 # DE, Germany
 47.254.193.234 # MY, Malaysia
 47.254.195.148 # MY, Malaysia
+47.254.229.9 # MY, Malaysia
 47.254.234.203 # MY, Malaysia
+47.254.236.6 # MY, Malaysia
 47.254.236.84 # MY, Malaysia
 47.254.239.55 # MY, Malaysia
 47.254.240.76 # MY, Malaysia
@@ -20442,6 +20544,7 @@
 47.77.190.158 # US, United States
 47.77.202.71 # US, United States
 47.77.204.57 # US, United States
+47.77.212.16 # US, United States
 47.77.216.159 # US, United States
 47.77.217.213 # US, United States
 47.77.226.99 # US, United States
@@ -20456,6 +20559,7 @@
 47.79.149.213 # JP, Japan
 47.79.23.248 # HK, Hong Kong
 47.79.233.136 # US, United States
+47.79.252.254 # US, United States
 47.79.32.6 # JP, Japan
 47.79.35.157 # JP, Japan
 47.79.37.117 # JP, Japan
@@ -20596,6 +20700,8 @@
 47.84.201.183 # SG, Singapore
 47.84.22.247 # SG, Singapore
 47.84.229.111 # SG, Singapore
+47.84.2.3 # SG, Singapore
+47.84.25.197 # SG, Singapore
 47.84.32.159 # SG, Singapore
 47.84.32.163 # SG, Singapore
 47.84.38.21 # SG, Singapore
@@ -20618,6 +20724,7 @@
 47.84.80.65 # SG, Singapore
 47.84.90.35 # SG, Singapore
 47.84.90.51 # SG, Singapore
+47.84.91.242 # SG, Singapore
 47.84.91.3 # SG, Singapore
 47.85.109.19 # US, United States
 47.85.12.243 # US, United States
@@ -20784,6 +20891,7 @@
 47.99.100.35 # CN, China
 47.99.105.248 # CN, China
 47.99.189.41 # CN, China
+47.99.206.201 # CN, China
 47.99.244.173 # CN, China
 47.99.36.27 # CN, China
 48.214.144.190 # US, United States
@@ -21625,6 +21733,7 @@
 59.22.132.236 # KR, South Korea
 59.22.189.147 # KR, South Korea
 59.22.214.87 # KR, South Korea
+59.22.68.213 # KR, South Korea
 59.23.119.158 # KR, South Korea
 59.23.133.212 # KR, South Korea
 59.23.196.182 # KR, South Korea
@@ -21914,6 +22023,7 @@
 62.171.163.68 # FR, France
 62.171.164.240 # FR, France
 62.171.167.11 # FR, France
+62.171.167.222 # FR, France
 62.171.169.98 # FR, France
 62.171.171.4 # FR, France
 62.171.174.195 # FR, France
@@ -22211,6 +22321,7 @@
 66.29.142.128 # US, United States
 66.29.156.94 # US, United States
 66.42.224.229 # US, United States
+66.42.233.26 # US, United States
 66.59.199.96 # US, United States
 66.63.187.66 # US, United States
 66.76.201.5 # US, United States
@@ -22234,6 +22345,7 @@
 67.205.159.167 # US, United States
 67.205.165.217 # US, United States
 67.205.173.62 # US, United States
+67.205.177.222 # US, United States
 67.205.177.48 # US, United States
 67.205.178.44 # US, United States
 67.205.182.76 # US, United States
@@ -22283,6 +22395,7 @@
 68.183.79.150 # DE, Germany
 68.183.80.79 # IN, India
 68.183.82.112 # IN, India
+68.183.82.56 # IN, India
 68.183.83.82 # IN, India
 68.183.87.241 # IN, India
 68.183.88.186 # IN, India
@@ -22685,6 +22798,7 @@
 77.83.206.248 # HK, Hong Kong
 77.83.246.174 # PL, Poland
 77.83.72.79 # RU, Russia
+77.85.114.120 # BG, Bulgaria
 77.87.103.131 # RU, Russia
 77.87.40.114 # UA, Ukraine
 77.90.148.2 # DE, Germany
@@ -23035,6 +23149,7 @@
 8.130.162.112 # CN, China
 81.30.162.18 # UA, Ukraine
 81.30.162.19 # UA, Ukraine
+8.130.166.251 # CN, China
 8.130.18.138 # CN, China
 8.130.184.62 # CN, China
 8.130.188.69 # CN, China
@@ -23043,9 +23158,11 @@
 8.130.51.206 # CN, China
 8.130.65.241 # CN, China
 8.130.76.76 # CN, China
+8.130.83.74 # CN, China
 81.31.208.198 # US, United States
 8.131.72.201 # CN, China
 8.133.185.52 # CN, China
+8.133.201.158 # CN, China
 8.133.241.135 # CN, China
 8.133.3.227 # CN, China
 8.134.112.34 # CN, China
@@ -23070,10 +23187,13 @@
 8.135.237.190 # CN, China
 8.136.115.90 # CN, China
 8.136.118.70 # CN, China
+8.136.121.201 # CN, China
 8.136.16.132 # CN, China
 8.136.23.158 # CN, China
+8.136.55.140 # CN, China
 81.36.95.164 # ES, Spain
 8.137.101.58 # CN, China
+8.137.104.206 # CN, China
 8.137.105.240 # CN, China
 8.137.159.210 # CN, China
 8.137.164.169 # CN, China
@@ -23127,6 +23247,7 @@
 8.148.187.113 # CN, China
 8.148.196.43 # CN, China
 8.148.200.35 # CN, China
+8.148.230.172 # CN, China
 8.148.240.102 # CN, China
 8.148.24.121 # CN, China
 8.148.247.39 # CN, China
@@ -23146,6 +23267,7 @@
 8.154.0.104 # CN, China
 8.154.0.67 # CN, China
 8.154.2.19 # CN, China
+8.155.144.216 # CN, China
 8.155.161.131 # CN, China
 8.155.42.170 # CN, China
 81.56.112.44 # IT, Italy
@@ -23159,6 +23281,7 @@
 8.162.13.232 # SG, Singapore
 81.62.135.233 # CH, Switzerland
 8.162.14.145 # SG, Singapore
+8.162.14.206 # SG, Singapore
 8.163.0.139 # SG, Singapore
 8.163.100.195 # SG, Singapore
 8.163.118.119 # SG, Singapore
@@ -23171,6 +23294,7 @@
 8.163.59.19 # SG, Singapore
 8.166.136.129 # SG, Singapore
 81.68.219.225 # CN, China
+81.68.236.78 # CN, China
 81.68.64.98 # CN, China
 81.70.167.132 # CN, China
 81.70.194.162 # CN, China
@@ -23190,6 +23314,7 @@
 8.208.24.38 # GB, United Kingdom
 8.208.32.60 # GB, United Kingdom
 8.208.44.152 # GB, United Kingdom
+8.208.46.148 # GB, United Kingdom
 8.208.46.206 # GB, United Kingdom
 8.208.47.7 # GB, United Kingdom
 8.208.71.170 # GB, United Kingdom
@@ -23350,11 +23475,13 @@
 8.215.37.28 # ID, Indonesia
 8.215.41.147 # ID, Indonesia
 82.154.208.23 # PT, Portugal
+8.215.43.101 # ID, Indonesia
 8.215.5.111 # ID, Indonesia
 8.215.59.203 # ID, Indonesia
 82.156.213.132 # CN, China
 82.156.38.68 # CN, China
 82.156.59.254 # CN, China
+8.215.67.112 # ID, Indonesia
 8.215.69.225 # ID, Indonesia
 8.215.69.55 # ID, Indonesia
 8.215.69.58 # ID, Indonesia
@@ -23373,6 +23500,7 @@
 8.216.1.230 # JP, Japan
 8.216.125.130 # JP, Japan
 8.216.128.108 # SG, Singapore
+8.216.13.2 # JP, Japan
 8.216.15.210 # JP, Japan
 8.216.1.59 # JP, Japan
 8.216.16.146 # JP, Japan
@@ -23416,6 +23544,7 @@
 8.217.22.108 # HK, Hong Kong
 8.217.22.176 # HK, Hong Kong
 8.217.227.216 # HK, Hong Kong
+8.217.23.241 # HK, Hong Kong
 8.217.235.121 # HK, Hong Kong
 8.217.241.206 # HK, Hong Kong
 8.217.24.233 # HK, Hong Kong
@@ -23498,6 +23627,7 @@
 8.219.129.183 # SG, Singapore
 8.219.130.201 # SG, Singapore
 8.219.13.246 # SG, Singapore
+8.219.133.175 # SG, Singapore
 8.219.135.120 # SG, Singapore
 8.219.136.142 # SG, Singapore
 8.219.136.190 # SG, Singapore
@@ -23527,8 +23657,10 @@
 8.219.156.180 # SG, Singapore
 8.219.157.231 # SG, Singapore
 8.219.159.142 # SG, Singapore
+8.219.159.67 # SG, Singapore
 8.219.160.139 # SG, Singapore
 8.219.161.255 # SG, Singapore
+8.219.162.183 # SG, Singapore
 8.219.164.114 # SG, Singapore
 8.219.164.164 # SG, Singapore
 8.219.164.76 # SG, Singapore
@@ -23560,10 +23692,13 @@
 8.219.188.223 # SG, Singapore
 8.219.191.155 # SG, Singapore
 8.219.197.241 # SG, Singapore
+8.219.198.97 # SG, Singapore
 8.219.199.30 # SG, Singapore
+8.219.200.224 # SG, Singapore
 8.219.202.52 # SG, Singapore
 8.219.205.114 # SG, Singapore
 8.219.205.56 # SG, Singapore
+8.219.206.230 # SG, Singapore
 8.219.208.67 # SG, Singapore
 8.219.209.119 # SG, Singapore
 8.219.209.40 # SG, Singapore
@@ -23572,11 +23707,13 @@
 8.219.211.41 # SG, Singapore
 8.219.212.247 # SG, Singapore
 8.219.213.181 # SG, Singapore
+8.219.217.101 # SG, Singapore
 8.219.217.21 # SG, Singapore
 8.219.218.53 # SG, Singapore
 8.219.218.85 # SG, Singapore
 8.219.219.94 # SG, Singapore
 8.219.220.7 # SG, Singapore
+8.219.221.83 # SG, Singapore
 8.219.222.121 # SG, Singapore
 8.219.222.152 # SG, Singapore
 8.219.222.194 # SG, Singapore
@@ -23628,9 +23765,12 @@
 8.219.50.197 # SG, Singapore
 8.219.5.116 # SG, Singapore
 8.219.5.152 # SG, Singapore
+8.219.5.19 # SG, Singapore
 8.219.53.208 # SG, Singapore
 8.219.54.247 # SG, Singapore
+8.219.57.175 # SG, Singapore
 8.219.58.31 # SG, Singapore
+8.219.60.77 # SG, Singapore
 8.219.61.173 # SG, Singapore
 8.219.61.243 # SG, Singapore
 8.219.63.200 # SG, Singapore
@@ -23642,6 +23782,7 @@
 82.197.58.130 # SA, Saudi Arabia
 82.197.58.135 # SA, Saudi Arabia
 8.219.77.57 # SG, Singapore
+8.219.81.129 # SG, Singapore
 8.219.84.110 # SG, Singapore
 8.219.84.130 # SG, Singapore
 8.219.85.215 # SG, Singapore
@@ -23650,6 +23791,7 @@
 8.219.89.158 # SG, Singapore
 8.219.89.162 # SG, Singapore
 8.219.89.92 # SG, Singapore
+8.219.9.178 # SG, Singapore
 82.199.197.245 # AM, Armenia
 8.219.92.23 # SG, Singapore
 8.219.93.199 # SG, Singapore
@@ -23695,6 +23837,7 @@
 8.220.223.196 # KR, South Korea
 8.220.240.70 # KR, South Korea
 8.220.241.169 # KR, South Korea
+8.220.243.23 # KR, South Korea
 8.220.244.100 # KR, South Korea
 8.220.245.132 # KR, South Korea
 8.220.245.161 # KR, South Korea
@@ -23737,6 +23880,7 @@
 8.222.139.48 # SG, Singapore
 8.222.140.84 # SG, Singapore
 8.222.141.12 # SG, Singapore
+8.222.142.24 # SG, Singapore
 8.222.142.60 # SG, Singapore
 8.222.143.108 # SG, Singapore
 8.222.146.31 # SG, Singapore
@@ -23744,6 +23888,7 @@
 8.222.147.160 # SG, Singapore
 8.222.147.209 # SG, Singapore
 8.222.147.45 # SG, Singapore
+8.222.147.71 # SG, Singapore
 8.222.151.143 # SG, Singapore
 8.222.151.84 # SG, Singapore
 8.222.152.46 # SG, Singapore
@@ -23779,6 +23924,7 @@
 8.222.169.160 # SG, Singapore
 8.222.169.164 # SG, Singapore
 8.222.169.217 # SG, Singapore
+8.222.169.96 # SG, Singapore
 8.222.170.169 # SG, Singapore
 8.222.170.87 # SG, Singapore
 8.222.171.203 # SG, Singapore
@@ -23802,6 +23948,7 @@
 8.222.181.42 # SG, Singapore
 8.222.182.143 # SG, Singapore
 8.222.182.7 # SG, Singapore
+8.222.183.199 # SG, Singapore
 8.222.183.20 # SG, Singapore
 8.222.183.249 # SG, Singapore
 8.222.183.7 # SG, Singapore
@@ -23814,6 +23961,7 @@
 8.222.188.53 # SG, Singapore
 8.222.188.76 # SG, Singapore
 8.222.193.183 # SG, Singapore
+8.222.195.67 # SG, Singapore
 8.222.195.89 # SG, Singapore
 8.222.197.158 # SG, Singapore
 8.222.197.183 # SG, Singapore
@@ -23840,6 +23988,7 @@
 8.222.233.19 # SG, Singapore
 8.222.233.235 # SG, Singapore
 8.222.233.248 # SG, Singapore
+8.222.235.11 # SG, Singapore
 8.222.238.10 # SG, Singapore
 8.222.238.80 # SG, Singapore
 8.222.239.151 # SG, Singapore
@@ -24189,6 +24338,7 @@
 86.13.96.102 # GB, United Kingdom
 86.160.225.60 # GB, United Kingdom
 86.183.242.247 # GB, United Kingdom
+86.235.178.129 # FR, France
 86.247.176.146 # FR, France
 86.25.166.250 # GB, United Kingdom
 86.253.186.50 # FR, France
@@ -24786,6 +24936,7 @@
 94.155.246.155 # BG, Bulgaria
 94.156.112.28 # DE, Germany
 94.156.112.34 # DE, Germany
+94.156.152.7 # BG, Bulgaria
 94.156.221.46 # BG, Bulgaria
 94.156.232.235 # BG, Bulgaria
 94.158.49.223 # UZ, Uzbekistan
@@ -25087,5 +25238,6 @@
 99.19.14.235 # US, United States
 99.254.201.174 # CA, Canada
 99.46.173.92 # US, United States
+99.85.55.239 # US, United States
 99.88.86.106 # US, United States
 99.92.204.98 # US, United States
